@@ -25,7 +25,7 @@
 ### 📫 Connect with me
 
 <p align="center">
-  <a href="https://9duarte.dev">
+  <a href="https://9duarte.dev?utm_source=github.com">
     <img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="mailto:duarte09marques@gmail.com">
